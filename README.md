@@ -32,11 +32,12 @@
 
 ## Input:
 
-### Output:
+### Output:<img width="1147" height="763" alt="Screenshot 2026-12-11 093137" src="https://github.com/user-attachments/assets/3cacb0ed-8ba3-49bb-bddd-a3d598751e6a" />
 
 
-### Name:
-### Register Number:
+
+### Name:STEPHY PAUL
+### Register Number:26009610
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
